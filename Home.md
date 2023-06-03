@@ -1,6 +1,6 @@
 Welcome to the Cowtact wiki!
 
 1. Database Schema
-2. Features Review
+2. [Features Review](https://github.com/keenlyhere/Cowtact/wiki/Features-Review)
 3. User Stories
 4. Wireframe
